@@ -1,0 +1,5 @@
+# Terraform state and local working files
+terraform/.terraform/
+terraform/terraform.tfstate
+terraform/terraform.tfstate.*
+terraform/*.tfplan
